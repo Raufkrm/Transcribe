@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Model / cache dirs (huggingface, ctranslate2, onnx, whisper, etc.)
+.cache/
+.huggingface/
+.faster_whisper/
+ctranslate2_models/
+whisper_assets/
+**/assets/*.onnx
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/
+temp/
+*.tmp
