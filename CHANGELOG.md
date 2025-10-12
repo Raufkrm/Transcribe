@@ -1,24 +1,40 @@
-# Changelog
+# 🎧 Transcriptor – Video → Transcript (+NL)
 
-All notable changes to this project will be documented here.
+Fast, offline video/audio transcription and translation tool built in Python with Faster-Whisper and Argos Translate.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+---
+
+## ⬇️ [Download Latest Version](https://github.com/Raufkrm/Transcribe/releases/latest/download/VideoTranscriber_windows_x64.zip)
+
+You can always get the newest build from the link above.  
+Each release also includes a `SHA256.txt` file for verification.
+
+---
+
+## 🗒️ Changelog
+
+All notable changes to this project are documented here.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
 ## [Unreleased]
-- 
+- Planned improvements:
+  - Add multilingual model selection
+  - Add online translation fallback
+  - Refine VAD for long recordings
 
 ---
 
 ## [v0.1.0-alpha.1] - 2025-10-12
 ### Added
-- Initial pre-release.
-- GPU check and safe fallback.
-- VAD crash prevention and safe fallback.
-- UI: English translations completed, dark mode improvements.
+- First pre-release build.
+- GPU detection with safe CPU fallback.
+- Fixed VAD crash when model missing.
+- UI improvements and full English localization.
+- Added “Donate” button linking to Buy Me a Coffee.
 
 ### Known issues
-- CPU-only mode is slower with large-v3 models.
-- Argos translation quality moderate.
+- GPU mode requires CUDA/cuDNN setup.
+- Argos translation accuracy varies.
