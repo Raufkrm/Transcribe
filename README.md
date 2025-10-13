@@ -6,7 +6,7 @@ Fast, offline transcription and translation tool built with **Python**, **Faster
 
 ## ⬇️ [Download Latest Version](https://github.com/Raufkrm/Transcribe/releases/latest/download/VideoTranscriber_windows_x64.zip)
 
-**👉 Always get the newest build** here — this link auto-updates whenever you publish a new (pre-)release on GitHub.  
+**👉 Always get the newest build**
 Each build includes:
 - `VideoTranscriber.exe` – the standalone Windows app
 - `SHA256.txt` – for checksum verification
